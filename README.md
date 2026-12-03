@@ -45,7 +45,7 @@ $ finger contact
 ```
 * 🌐 **Website:** [portfolio.dev](https://yourwebsite.com)
 * 📧 **Email:** Russianaccount2@proton.me
-* 💬 **LinkedIn:** [:https://www.linkedin.com/services/page/62a58634639ab69291/admin/]
+* 💬 **LinkedIn:** [:www.linkedin.com/in/joão-victor-correa-de-almeida-6b0416408/]
 
 ```bash
 $ sudo rm -rf /errors
